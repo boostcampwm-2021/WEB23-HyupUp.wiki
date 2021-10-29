@@ -17,7 +17,10 @@
 <details>
 <summary>스크럼</summary>
 <div markdown="1">       
-
+[2021-10-25]()
+</div>
+<div markdown="1">       
+[2021-10-26]()
 </div>
 </details>
 <details>
