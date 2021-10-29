@@ -1,8 +1,10 @@
 ## HyupUp
 
+## Ground Rule
+
 ## Planning
 
 ## Agile Process
 
-## Ground Rule
+
 
