@@ -2,7 +2,7 @@
 - 팀원소개
 
 ## Project
-- 백로그
+- [백로그](https://oasis-pocket-331.notion.site/8a0cedb52c0a4100921a422eb464e5a2?v=e5072297526c4031b4a0809059d3dac9)
 - 와이어프레임
 - 프로토타입
 - 기술스택
