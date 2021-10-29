@@ -16,9 +16,17 @@
 ## Agile Process
 <details>
 <summary>스크럼</summary>
-<div markdown="1">       
+<div markdown="1">
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211025-scrum">211025</a>       
 </div>
 <div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211026-scrum">211026</a>       
+</div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211028-scrum">211028</a>       
+</div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211029-scrum">211029</a>       
 </div>
 </details>
 <details>
