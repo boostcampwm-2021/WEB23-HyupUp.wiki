@@ -48,7 +48,7 @@
 <details>
 <summary>기술적 고민</summary>
 <div markdown="1">       
-
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/Babel%EC%9D%84-%EC%8D%A8%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">Babel을 써야하는 이유</a>
 </div>
 </details>
 
