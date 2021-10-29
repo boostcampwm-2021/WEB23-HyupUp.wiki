@@ -10,7 +10,7 @@
 - ERD
 
 ## Ground Rule
-- 컨밴션
+- [컨밴션](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 팀규칙
 
 ## Agile Process
