@@ -32,8 +32,25 @@
 <details>
 <summary>회의록</summary>
 <div markdown="1">       
-
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211025-meeting">211025-meeting</a>       
 </div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211026-meeting">211026-meeting</a>       
+</div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211027-meeting">211027-meeting</a>       
+</div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211028-meeting">211028-meeting</a>       
+</div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211029-meeting">211029-meeting</a>       
+</div>
+
+
+
+
+
 </details>
 <details>
 <summary>회고록</summary>
