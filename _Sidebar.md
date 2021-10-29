@@ -14,10 +14,32 @@
 - [팀규칙](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
 ## Agile Process
+<details>
+<summary>스크럼</summary>
+<div markdown="1">       
+
+</div>
+</details>
+<details>
+<summary>회의록</summary>
+<div markdown="1">       
+
+</div>
+</details>
+<details>
+<summary>회고록</summary>
+<div markdown="1">       
+
+</div>
+</details>
+<details>
+<summary>기술적 고민</summary>
+<div markdown="1">       
+
+</div>
+</details>
 - 스크럼
 - 회의록
 - 회고록
 - 기술적고민
-
-
 
