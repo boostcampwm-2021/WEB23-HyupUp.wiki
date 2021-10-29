@@ -11,7 +11,7 @@
 
 ## Ground Rule
 - [컨밴션](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-- 팀규칙
+- [팀규칙](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
 ## Agile Process
 - 스크럼
