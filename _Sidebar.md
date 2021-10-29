@@ -1,10 +1,5 @@
 ## HyupUp
 - [팀원소개](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
-- [J066 김현민](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/J066-%EA%B9%80%ED%98%84%EB%AF%BC)
-- [J137 윤해수]()
-- [J155 이인송]()
-- [J164 이찬호]()
-
 
 ## Project
 - [백로그](https://oasis-pocket-331.notion.site/8a0cedb52c0a4100921a422eb464e5a2?v=e5072297526c4031b4a0809059d3dac9)
