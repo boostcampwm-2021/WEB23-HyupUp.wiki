@@ -47,7 +47,7 @@
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211029-meeting">211029-meeting</a>       
 </div>
 <div markdown="1">       
-<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211101---2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211101 - 2주차 스프린트 회의록g</a>       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211101---2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211101 - 2주차 스프린트 회의록</a>       
 </div>
 
 
