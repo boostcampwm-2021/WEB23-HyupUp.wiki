@@ -71,8 +71,13 @@
 
 <details>
 <summary>데모</summary>
-<div markdown="1">       
+<div markdown="1">
+<div>       
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211029---Demo">1주차 데모 </a>
+</div>
+<div>
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8">2주차 데모</a>
+</div>
 </div>
 </details>
 
