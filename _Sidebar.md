@@ -4,10 +4,11 @@
 ## Project
 - [백로그](https://oasis-pocket-331.notion.site/8a0cedb52c0a4100921a422eb464e5a2?v=e5072297526c4031b4a0809059d3dac9)
 - [와이어프레임](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=0%3A1)
-- 프로토타입
+- [디자인시스템](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=45%3A2)
+- [프로토타입](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=180%3A56)
 - 기술스택
 - 폴더구조
-- ERD
+- [ERD](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fff7c758-25aa-4b46-91f7-86963af9a667/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211105%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211105T101242Z&X-Amz-Expires=86400&X-Amz-Signature=bae3d63185ab0cdbf4efcbe129b05cf9aed95ffbfcf8f514589d5a2de4221e90&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
 ## Ground Rule
 - [컨밴션](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
