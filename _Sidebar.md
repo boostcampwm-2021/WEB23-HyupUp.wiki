@@ -73,7 +73,7 @@
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D---211028">211028</a>
 </div>
 <div>
-<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D---211029">211029</a>
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-211029">211029</a>
 </div>
 <div>
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D---211101">211101</a>
