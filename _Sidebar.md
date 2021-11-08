@@ -107,6 +107,9 @@
 <div>
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D---211105">211105</a>
 </div>
+<div>
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D---211108">211108</a>
+</div>
 </details>
 
 <details>
