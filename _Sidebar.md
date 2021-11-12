@@ -139,8 +139,11 @@
 
 <details>
 <summary>기술적 고민</summary>
-<div markdown="1">       
-<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%99%9C-%EC%9D%B4-%EA%B8%B0%EC%88%A0%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%3F">왜 이 기술이 필요한가?</a>
-</div>
+  <div markdown="1">       
+    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%99%9C-%EC%9D%B4-%EA%B8%B0%EC%88%A0%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%3F">왜 이 기술이 필요한가?</a>
+  </div>
+  <div>
+    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%9D%98-%EB%8C%80%EC%83%81">상태관리의 대상</a>
+  </div>
 </details>
 
