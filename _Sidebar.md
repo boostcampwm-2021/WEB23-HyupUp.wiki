@@ -1,20 +1,29 @@
-## HyupUp
+## 👥 HyupUp
 - [팀원소개](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
 
-## Project
+## 🚀 Project
 - [백로그](https://oasis-pocket-331.notion.site/8a0cedb52c0a4100921a422eb464e5a2?v=e5072297526c4031b4a0809059d3dac9)
 - [와이어프레임](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=0%3A1)
 - [디자인시스템](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=45%3A2)
 - [프로토타입](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=180%3A56)
 - 기술스택
 - 폴더구조
+
+## 📚 Documents
+- API
+- Design
+- Hooks
 - [ERD](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fff7c758-25aa-4b46-91f7-86963af9a667/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211105%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211105T101242Z&X-Amz-Expires=86400&X-Amz-Signature=bae3d63185ab0cdbf4efcbe129b05cf9aed95ffbfcf8f514589d5a2de4221e90&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
-## Ground Rule
+## ❗️ Ground Rule
 - [컨밴션](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [팀규칙](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
-## Agile Process
+## 🧐 Discussion
+- [왜 이 기술이 필요한가](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%99%9C-%EC%9D%B4-%EA%B8%B0%EC%88%A0%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%3F)
+- [상태 관리의 대상](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%9D%98-%EB%8C%80%EC%83%81)
+
+## 🎢 Agile Process
 <details>
 <summary>스크럼</summary>
 <div markdown="1">
@@ -162,12 +171,15 @@
 </details>
 
 <details>
-<summary>기술적 고민</summary>
+<summary>피어 세션</summary>
   <div markdown="1">       
-    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%99%9C-%EC%9D%B4-%EA%B8%B0%EC%88%A0%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%3F">왜 이 기술이 필요한가?</a>
+    <a href="">With 서대문 코딩 클럽(Web29)</a>
   </div>
   <div>
-    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%9D%98-%EB%8C%80%EC%83%81">상태관리의 대상</a>
+    <a href="">With 신안우이(Web19)</a>
+  </div>
+  <div>
+    <a href="">With BooduckSound(Web02)</a>
   </div>
 </details>
 
