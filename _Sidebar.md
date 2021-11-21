@@ -6,7 +6,7 @@
 - [와이어프레임](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=0%3A1)
 - [디자인시스템](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=45%3A2)
 - [프로토타입](https://www.figma.com/file/bnu2fR4XSstILgXYPRkvIP/HyupUp?node-id=180%3A56)
-- 기술스택
+- [기술스택](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - 폴더구조
 
 ## 📚 Documents
