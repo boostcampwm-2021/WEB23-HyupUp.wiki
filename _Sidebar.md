@@ -10,10 +10,11 @@
 - 폴더구조
 
 ## 📚 Documents
-- API
-- Design
-- Hooks
-- [ERD](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fff7c758-25aa-4b46-91f7-86963af9a667/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211105%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211105T101242Z&X-Amz-Expires=86400&X-Amz-Signature=bae3d63185ab0cdbf4efcbe129b05cf9aed95ffbfcf8f514589d5a2de4221e90&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+- [API](https://oasis-pocket-331.notion.site/API-4cdb0639248d4a13baa68d198248c99c)
+- [Socket](https://oasis-pocket-331.notion.site/Socket-b983b1ae803144ab92b4c966213e6c68)
+- [Design](https://oasis-pocket-331.notion.site/Design-b3a0e906bc894d22a91676f2f649da2c)
+- [Hooks](https://oasis-pocket-331.notion.site/Hooks-587a51c584d74055a1e560f59a8d1345)
+- [ERD](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/ERD)
 
 ## ❗️ Ground Rule
 - [컨밴션](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
