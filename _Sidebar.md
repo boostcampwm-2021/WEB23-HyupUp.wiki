@@ -173,13 +173,13 @@
 <details>
 <summary>피어 세션</summary>
   <div markdown="1">       
-    <a href="">With 서대문 코딩 클럽(Web29)</a>
+    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/With-%EC%84%9C%EB%8C%80%EB%AC%B8-%EC%BD%94%EB%94%A9-%ED%81%B4%EB%9F%BD(Web29)">With 서대문 코딩 클럽(Web29)</a>
   </div>
   <div>
-    <a href="">With 신안우이(Web19)</a>
+    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/With-%EC%8B%A0%EC%95%88%EC%9A%B0%EC%9D%B4(Web19)">With 신안우이(Web19)</a>
   </div>
   <div>
-    <a href="">With BooduckSound(Web02)</a>
+    <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/With-BooduckSound(Web02)">With BooduckSound(Web02)</a>
   </div>
 </details>
 
