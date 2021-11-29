@@ -136,10 +136,13 @@
   <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211108-3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211108 - 3주차 스프린트 회의록</a>
 </div>
 <div markdown="1">
-  <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211108-4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211108 - 4주차 스프린트 회의록</a>
+  <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211115-4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211115 - 4주차 스프린트 회의록</a>
 </div>
 <div markdown="1">
-  <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211108-5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211108 - 5주차 스프린트 회의록</a>
+  <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211122-5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211122 - 5주차 스프린트 회의록</a>
+</div>
+<div markdown="1">
+  <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/21129-6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">211129 - 6주차 스프린트 회의록</a>
 </div>
 </details>
 <details>
