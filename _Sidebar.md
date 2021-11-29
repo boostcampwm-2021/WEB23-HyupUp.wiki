@@ -101,6 +101,10 @@
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211125-scrum
 ">211125-scrum</a>       
 </div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211126-scrum
+">211126-scrum</a>       
+</div>
 </details>
 <details>
 <summary>회의록</summary>
