@@ -103,7 +103,11 @@
 </div>
 <div markdown="1">       
 <a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211126-scrum
-">211126-scrum</a>       
+">211129-scrum</a>       
+</div>
+<div markdown="1">       
+<a href="https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/211130-scrum
+">211130-scrum</a>       
 </div>
 </details>
 <details>
