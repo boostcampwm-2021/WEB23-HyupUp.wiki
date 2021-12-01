@@ -27,6 +27,7 @@
 - [Immer js 도입배경](https://wind-knight-242.notion.site/Immer-js-7f8f683d3ac440b29fe285d6f9cd9d15)
 - [Recoil로의 마이그레이션](https://wind-knight-242.notion.site/Recoil-4078d8cbe90c4ba488cc035a43b6d4cb)
 - [Redis의 도입 배경](https://wind-knight-242.notion.site/Redis-52b8cae5585f44eea40c93c3dbe72f51)
+- [Infinite Scroll 도입하기](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/Infinite-scroll-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0)
 
 ## 🎢 Agile Process
 <details>
