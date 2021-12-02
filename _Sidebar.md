@@ -21,7 +21,6 @@
 - [팀규칙](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
 ## 🧐 Discussion
-- [왜 이 기술이 필요한가](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%99%9C-%EC%9D%B4-%EA%B8%B0%EC%88%A0%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%3F)
 - [상태 관리의 대상](https://github.com/boostcampwm-2021/WEB23-HyupUp/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%9D%98-%EB%8C%80%EC%83%81)
 - [바닥부터 개발환경 구축하기](https://wind-knight-242.notion.site/66860a1ebb394287a3b9c9fdcbe164b0)
 - [Immer js 도입배경](https://wind-knight-242.notion.site/Immer-js-7f8f683d3ac440b29fe285d6f9cd9d15)
